@@ -16,7 +16,7 @@ import { isPrivacyPolicyVisible } from "@/lib/privacy-flag";
 
 const MVP_TITLE = "AD Vila Chã | Igreja Evangélica em Vila do Conde";
 const MVP_DESCRIPTION =
-  "Assembleia de Deus de Vila Chã, igreja evangélica em Vila Chã, Vila do Conde e Barcelos: quem somos, ministérios, horários dos cultos e contactos.";
+  "Assembleia de Deus Vila Chã, igreja evangélica em Vila Chã, Vila do Conde e Barcelos: quem somos, ministérios, horários dos cultos e contactos.";
 
 export async function generateMetadata(): Promise<Metadata> {
   // Coming-soon metadata comes from the root layout.
@@ -29,7 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       locale: "pt_PT",
-      siteName: "Assembleia de Deus de Vila Chã",
+      siteName: "Assembleia de Deus Vila Chã",
       title: MVP_TITLE,
       description: MVP_DESCRIPTION,
     },

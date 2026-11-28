@@ -30,7 +30,7 @@ export function History() {
             <span className="text-gradient-ember">comunidade</span>
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
-            Há mais de cinquenta anos que a Assembleia de Deus de Vila Chã
+            Há mais de cinquenta anos que a Assembleia de Deus Vila Chã
             caminha ao lado da comunidade e das famílias: em celebração, em
             oração e no serviço ao próximo. Mudaram as gerações e os lugares, a
             missão é a mesma.

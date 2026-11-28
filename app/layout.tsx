@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: "AD Vila Chã | Em breve",
   description:
-    "Assembleia de Deus de Vila Chã: o novo site está a caminho. Em breve com toda a informação sobre a nossa igreja.",
+    "Assembleia de Deus Vila Chã: o novo site está a caminho. Em breve com toda a informação sobre a nossa igreja.",
   openGraph: {
     type: "website",
     locale: "pt_PT",
-    siteName: "Assembleia de Deus de Vila Chã",
+    siteName: "Assembleia de Deus Vila Chã",
   },
   twitter: { card: "summary_large_image" },
 };
