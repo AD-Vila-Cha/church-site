@@ -9,7 +9,7 @@ import { POLICY_INTRO, POLICY_SECTIONS, POLICY_UPDATED } from "@/lib/privacy-pol
 
 export const metadata: Metadata = {
   title: "Política de Privacidade | AD Vila Chã",
-  description: "Como a Assembleia de Deus de Vila Chã trata os dados pessoais dos visitantes deste site.",
+  description: "Como a Assembleia de Deus Vila Chã trata os dados pessoais dos visitantes deste site.",
   alternates: { canonical: "/politica-de-privacidade" },
 };
 

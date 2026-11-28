@@ -12,7 +12,7 @@ export function churchJsonLd(showMvp: boolean) {
     "@context": "https://schema.org",
     // `Church` is only a Place in schema.org; `Organization` is what allows `email` and `location`.
     "@type": ["Organization", "Church"],
-    name: "Assembleia de Deus de Vila Chã",
+    name: "Assembleia de Deus Vila Chã",
     url,
     logo: `${url}/logo-icon.png`,
     image: `${url}/opengraph-image.jpg`,
@@ -20,7 +20,7 @@ export function churchJsonLd(showMvp: boolean) {
     sameAs: SOCIALS.map((s) => s.href),
     location: visibleLocations(showMvp).map((loc) => ({
       "@type": "Church",
-      name: `Assembleia de Deus de Vila Chã — ${loc.city}`,
+      name: `Assembleia de Deus Vila Chã — ${loc.city}`,
       address: {
         "@type": "PostalAddress",
         streetAddress: loc.street,

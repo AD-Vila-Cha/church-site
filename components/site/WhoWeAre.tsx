@@ -35,7 +35,7 @@ export function WhoWeAre() {
           </div>
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p>
-              A Assembleia de Deus de Vila Chã é uma comunidade evangélica
+              A Assembleia de Deus Vila Chã é uma comunidade evangélica
               pentecostal ao serviço das pessoas do concelho de Vila do Conde
               e região há mais de cinquenta anos. Existimos para que homens,
               mulheres e crianças conheçam Jesus Cristo, cresçam à Sua
