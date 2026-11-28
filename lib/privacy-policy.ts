@@ -29,7 +29,7 @@ export const POLICY_SECTIONS: Block[] = [
     items: [
       "Registos do servidor (endereço IP, página visitada, data e hora, browser): para garantir a segurança e o funcionamento do site. Fundamento: interesse legítimo.",
       "Estatísticas de visitas, anónimas e sem cookies: para perceber que conteúdos são úteis e melhorá-los. Fundamento: interesse legítimo.",
-      "Mensagens que nos envie voluntariamente por email ou WhatsApp: para lhe respondermos. Fundamento: o seu consentimento, dado ao contactar-nos.",
+      "Mensagens que nos envie voluntariamente por email: para lhe respondermos. Fundamento: o seu consentimento, dado ao contactar-nos.",
     ],
   },
   {
@@ -42,7 +42,6 @@ export const POLICY_SECTIONS: Block[] = [
     title: "Com quem partilhamos os dados",
     items: [
       "Vercel Inc., que aloja o site e mede as visitas, na qualidade de subcontratante.",
-      "WhatsApp (Meta), apenas se escolher contactar-nos por essa via; aplica-se a política de privacidade deles.",
       "As ligações para Instagram, Facebook e YouTube levam-no a sites de terceiros, com políticas próprias.",
     ],
   },
@@ -57,7 +56,7 @@ export const POLICY_SECTIONS: Block[] = [
     items: [
       "Registos do servidor: até 30 dias.",
       "Estatísticas de visitas: são agregadas e anónimas, não identificam ninguém.",
-      "Mensagens por email ou WhatsApp: até 12 meses após o último contacto, ou até pedir o apagamento.",
+      "Mensagens por email: até 12 meses após o último contacto, ou até pedir o apagamento.",
     ],
   },
   {
