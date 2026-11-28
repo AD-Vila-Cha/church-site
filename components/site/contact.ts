@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Youtube } from "@/components/site/SocialIcons";
 
-export const CONTACT_EMAIL = "geral@advilacha.pt";
+export const CONTACT_EMAIL = "geral@advc.pt";
 
 export const PHONE_DISPLAY = "+351 961 208 312";
 export const PHONE_URL = "tel:+351961208312";

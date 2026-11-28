@@ -31,7 +31,7 @@ export function ComingSoonFooter({ showPrivacyLink = false }: { showPrivacyLink?
         </div>
 
         <div className="text-center text-sm text-muted-foreground md:text-right">
-          <p>© {new Date().getFullYear()} Assembleia de Deus de Vila Chã</p>
+          <p>© {new Date().getFullYear()} Assembleia de Deus Vila Chã</p>
           {showPrivacyLink && (
             <Link
               href="/politica-de-privacidade"
@@ -147,7 +147,7 @@ export function Footer({ showPrivacyLink = false }: { showPrivacyLink?: boolean 
               Meio século ao serviço da comunidade
             </p>
             <p className="mt-2 text-sm text-muted-foreground">
-              © {new Date().getFullYear()} Assembleia de Deus de Vila Chã
+              © {new Date().getFullYear()} Assembleia de Deus Vila Chã
             </p>
             {showPrivacyLink && (
               <Link

@@ -1,9 +1,11 @@
+import { CONTACT_EMAIL } from "@/components/site/contact";
+
 // Legal name and registered address as in the advc.pt registration (DNS.pt) and the NIF record.
 export const CONTROLLER = {
   name: "Igreja Evangélica Assembleia de Deus em Vila Chã",
   nif: "592 005 208",
   address: "Rua do Facho, n.º 141, 4485-717 Vila Chã, Vila do Conde",
-  email: "geral@advc.pt",
+  email: CONTACT_EMAIL,
 };
 
 // TODO(#67, confirm before publishing): the retention periods below are proposals; check
