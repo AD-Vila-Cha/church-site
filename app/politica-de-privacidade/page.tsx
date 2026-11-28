@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Política de Privacidade | AD Vila Chã",
   description: "Como a Assembleia de Deus de Vila Chã trata os dados pessoais dos visitantes deste site.",
   alternates: { canonical: "/politica-de-privacidade" },
-  // PROTOTYPE: placeholder legal details, keep out of search until they are real.
+  // Keep out of search while the policy is still behind its flag.
   robots: { index: false },
 };
 
