@@ -120,7 +120,7 @@ export default async function Home() {
         </section>
       </main>
 
-      {showMvp ? <Footer showPrivacyLink={showPrivacyLink} /> : <ComingSoonFooter />}
+      {showMvp ? <Footer showPrivacyLink={showPrivacyLink} /> : <ComingSoonFooter showPrivacyLink={showPrivacyLink} />}
     </div>
   );
 }

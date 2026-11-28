@@ -1,18 +1,15 @@
-import { CONTACT_EMAIL } from "@/components/site/contact";
-
-// PROTOTYPE: every value in CONTROLLER is made-up. Replace with the church's real
-// legal details (confirm with the pastoral team) before the policy goes public.
+// Legal name and registered address as in the advc.pt registration (DNS.pt) and the NIF record.
 export const CONTROLLER = {
-  name: "Associação Exemplo da Igreja de Vila Chã",
-  nif: "500 000 000",
-  address: "Rua Exemplo, 123, 4480-000 Vila do Conde",
-  email: CONTACT_EMAIL,
+  name: "Igreja Evangélica Assembleia de Deus em Vila Chã",
+  nif: "592 005 208",
+  address: "Rua do Facho, n.º 141, 4485-717 Vila Chã, Vila do Conde",
+  email: "geral@advc.pt",
 };
 
 // TODO(#67, confirm before publishing): the retention periods below are proposals; check
 // Vercel's real log retention and the transfer mechanism it relies on (SCCs / EU-US DPF),
 // and have the text reviewed (cookie-law position under Lei 41/2004 included).
-export const POLICY_UPDATED = "2026-10-12";
+export const POLICY_UPDATED = "2026-11-28";
 
 type Block = { title: string; paragraphs?: string[]; items?: string[] };
 
@@ -32,7 +29,7 @@ export const POLICY_SECTIONS: Block[] = [
     items: [
       "Registos do servidor (endereço IP, página visitada, data e hora, browser): para garantir a segurança e o funcionamento do site. Fundamento: interesse legítimo.",
       "Estatísticas de visitas, anónimas e sem cookies: para perceber que conteúdos são úteis e melhorá-los. Fundamento: interesse legítimo.",
-      "Mensagens que nos envie voluntariamente por email ou WhatsApp: para lhe respondermos. Fundamento: o seu consentimento, dado ao contactar-nos.",
+      "Mensagens que nos envie voluntariamente por email: para lhe respondermos. Fundamento: o seu consentimento, dado ao contactar-nos.",
     ],
   },
   {
@@ -45,7 +42,6 @@ export const POLICY_SECTIONS: Block[] = [
     title: "Com quem partilhamos os dados",
     items: [
       "Vercel Inc., que aloja o site e mede as visitas, na qualidade de subcontratante.",
-      "WhatsApp (Meta), apenas se escolher contactar-nos por essa via; aplica-se a política de privacidade deles.",
       "As ligações para Instagram, Facebook e YouTube levam-no a sites de terceiros, com políticas próprias.",
     ],
   },
@@ -60,7 +56,7 @@ export const POLICY_SECTIONS: Block[] = [
     items: [
       "Registos do servidor: até 30 dias.",
       "Estatísticas de visitas: são agregadas e anónimas, não identificam ninguém.",
-      "Mensagens por email ou WhatsApp: até 12 meses após o último contacto, ou até pedir o apagamento.",
+      "Mensagens por email: até 12 meses após o último contacto, ou até pedir o apagamento.",
     ],
   },
   {
