@@ -8,11 +8,10 @@ export const mvpFlag = flag<boolean>({
   adapter: vercelAdapter,
 });
 
-// Separate from `mvp` so an unfinished privacy policy can never block the MVP launch.
-// The policy page and its footer link need BOTH flags on (see `lib/privacy-flag.ts`).
+// Separate from `mvp` so the privacy policy can go live on the coming-soon page before the MVP launch.
 export const privacyFlag = flag<boolean>({
   key: "privacy",
   description:
-    "Show the privacy policy page and footer link — also requires the mvp flag; keeps the policy from blocking the MVP launch",
+    "Show the privacy policy page and its footer link, on both the coming-soon page and the MVP",
   adapter: vercelAdapter,
 });
