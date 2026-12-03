@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, SOCIALS } from "@/components/site/contact";
+import { CONTACT_EMAIL, LEGAL_NAME, NIPC, SOCIALS } from "@/components/site/contact";
 import { visibleLocations } from "@/components/site/locations";
 import { getSiteUrl } from "@/lib/site";
 
@@ -13,6 +13,8 @@ export function churchJsonLd(showMvp: boolean) {
     // `Church` is only a Place in schema.org; `Organization` is what allows `email` and `location`.
     "@type": ["Organization", "Church"],
     name: "Assembleia de Deus Vila Chã",
+    legalName: LEGAL_NAME,
+    taxID: NIPC,
     url,
     logo: `${url}/logo-icon.png`,
     image: `${url}/opengraph-image.jpg`,

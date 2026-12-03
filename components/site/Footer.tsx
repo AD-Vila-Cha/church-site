@@ -1,7 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MessageCircle, Phone } from "lucide-react";
-import { CONTACT_EMAIL, PHONE_DISPLAY, PHONE_URL, SOCIALS, WHATSAPP_URL } from "@/components/site/contact";
+import {
+  CONTACT_EMAIL,
+  LEGAL_NAME,
+  NIPC,
+  PHONE_DISPLAY,
+  PHONE_URL,
+  SOCIALS,
+  WHATSAPP_URL,
+} from "@/components/site/contact";
+
+const LEGAL_LINE = `${LEGAL_NAME} · NIPC ${NIPC}`;
 
 // Slim footer shown while the MVP is gated (production, `mvp` flag off).
 export function ComingSoonFooter({ showPrivacyLink = false }: { showPrivacyLink?: boolean }) {
@@ -32,6 +42,7 @@ export function ComingSoonFooter({ showPrivacyLink = false }: { showPrivacyLink?
 
         <div className="text-center text-sm text-muted-foreground md:text-right">
           <p>© {new Date().getFullYear()} Assembleia de Deus Vila Chã</p>
+          <p className="mt-1 text-xs">{LEGAL_LINE}</p>
           {showPrivacyLink && (
             <Link
               href="/politica-de-privacidade"
@@ -149,6 +160,7 @@ export function Footer({ showPrivacyLink = false }: { showPrivacyLink?: boolean 
             <p className="mt-2 text-sm text-muted-foreground">
               © {new Date().getFullYear()} Assembleia de Deus Vila Chã
             </p>
+            <p className="mt-1 text-xs text-muted-foreground">{LEGAL_LINE}</p>
             {showPrivacyLink && (
               <Link
                 href="/politica-de-privacidade"
