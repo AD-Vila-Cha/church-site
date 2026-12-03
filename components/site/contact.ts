@@ -2,9 +2,6 @@ import { Facebook, Instagram, Youtube } from "@/components/site/SocialIcons";
 
 export const CONTACT_EMAIL = "geral@advc.pt";
 
-// Legal name and NIPC as registered (cartão de pessoa coletiva). Shown in the footer because
-// Google for Nonprofits requires the charity ID to be displayed; the NIPC stays unspaced to match
-// the number submitted to Google.
 export const LEGAL_NAME = "Igreja Evangélica Assembleia de Deus em Vila Chã";
 export const NIPC = "592005208";
 
