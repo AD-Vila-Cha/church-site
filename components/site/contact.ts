@@ -2,6 +2,9 @@ import { Facebook, Instagram, Youtube } from "@/components/site/SocialIcons";
 
 export const CONTACT_EMAIL = "geral@advc.pt";
 
+export const LEGAL_NAME = "Igreja Evangélica Assembleia de Deus em Vila Chã";
+export const NIPC = "592005208";
+
 export const PHONE_DISPLAY = "+351 961 208 312";
 export const PHONE_URL = "tel:+351961208312";
 export const WHATSAPP_URL = `https://wa.me/351961208312?text=${encodeURIComponent(

@@ -1,9 +1,9 @@
-import { CONTACT_EMAIL } from "@/components/site/contact";
+import { CONTACT_EMAIL, LEGAL_NAME, NIPC } from "@/components/site/contact";
 
-// Legal name and registered address as in the advc.pt registration (DNS.pt) and the NIF record.
+// Legal name and registered address as in the advc.pt registration (DNS.pt) and the NIPC record.
 export const CONTROLLER = {
-  name: "Igreja Evangélica Assembleia de Deus em Vila Chã",
-  nif: "592 005 208",
+  name: LEGAL_NAME,
+  nipc: NIPC,
   address: "Rua do Facho, n.º 141, 4485-717 Vila Chã, Vila do Conde",
   email: CONTACT_EMAIL,
 };
@@ -23,7 +23,7 @@ export const POLICY_SECTIONS: Block[] = [
   {
     title: "Quem é o responsável pelo tratamento",
     paragraphs: [
-      `${CONTROLLER.name}, NIF ${CONTROLLER.nif}, com sede em ${CONTROLLER.address}. Para qualquer questão sobre dados pessoais, contacte ${CONTROLLER.email}.`,
+      `${CONTROLLER.name}, NIPC ${CONTROLLER.nipc}, com sede em ${CONTROLLER.address}. Para qualquer questão sobre dados pessoais, contacte ${CONTROLLER.email}.`,
     ],
   },
   {
