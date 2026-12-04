@@ -17,10 +17,10 @@ const LEGAL_LINE = `${LEGAL_NAME} · NIPC ${NIPC}`;
 export function ComingSoonFooter({ showPrivacyLink = false }: { showPrivacyLink?: boolean }) {
   return (
     <footer className="border-t bg-surface">
-      <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-6 px-5 py-10 md:flex-row md:justify-between md:px-8">
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-6 px-5 py-10 md:grid md:grid-cols-[1fr_auto_1fr] md:px-8">
         <a
           href={`mailto:${CONTACT_EMAIL}`}
-          className="flex items-center gap-3 text-muted-foreground transition-colors hover:text-primary"
+          className="flex items-center gap-3 text-muted-foreground transition-colors hover:text-primary md:justify-self-start"
         >
           <Mail className="h-4 w-4 shrink-0 text-primary" /> {CONTACT_EMAIL}
         </a>
@@ -40,7 +40,7 @@ export function ComingSoonFooter({ showPrivacyLink = false }: { showPrivacyLink?
           ))}
         </div>
 
-        <div className="text-center text-sm text-muted-foreground md:text-right">
+        <div className="text-center text-sm text-muted-foreground md:justify-self-end md:text-right">
           <p>© {new Date().getFullYear()} Assembleia de Deus Vila Chã</p>
           <p className="mt-1 text-xs">{LEGAL_LINE}</p>
           {showPrivacyLink && (
