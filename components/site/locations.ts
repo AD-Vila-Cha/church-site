@@ -1,6 +1,14 @@
 type Service = { day: string; time: string; type: string; comingSoonOnly?: boolean; monthly?: boolean };
 
-type Access = { parking: string; publicTransport?: boolean };
+export type Transport = {
+  modes: ("metro" | "bus")[];
+  summary: string;
+  details: string;
+  timetable?: string;
+};
+
+// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gets its own row, with the route details behind the card's "Como chegar" toggle.
+type Access = { parking: string; publicTransport?: boolean; transport?: Transport };
 
 export type Location = {
   name: string;
@@ -24,7 +32,16 @@ export const LOCATIONS: Location[] = [
     street: "R. do Facho 141",
     postalCode: "4485-717",
     maps: "https://www.google.com/maps/search/?api=1&query=Igreja%20Evang%C3%A9lica%20Assembleia%20de%20Deus%20de%20Vila%20Ch%C3%A3&query_place_id=ChIJuV7aWQBDJA0R7eeYOo1JGqc",
-    access: { parking: "Estacionamento gratuito no local" },
+    access: {
+      parking: "Estacionamento gratuito no local",
+      transport: {
+        modes: ["metro", "bus"],
+        summary: "Metro + autocarro, paragem a 4 min a pé",
+        details:
+          "Metro até Modivas Sul ou VC Fashion Outlet, depois autocarro Unir 3531 até à paragem Praia de Vila Chã.",
+        timetable: "https://paragens.amp.pt/web/horarios_pdf/schedules/UT3/3531.pdf",
+      },
+    },
     services: [
       { day: "Dom", time: "10:00", type: "Culto de Celebração" },
       { day: "Dom", time: "15:00", type: "Culto de Ceia (1.º domingo do mês)", monthly: true },
@@ -63,7 +80,7 @@ export const LOCATIONS: Location[] = [
   },
 ];
 
-// One line for the access row; parking and public transport share the "nas proximidades" wording.
+// One line for the parking row; generic public transport shares its "nas proximidades" wording.
 export const accessLabel = ({ parking, publicTransport }: Access) =>
   publicTransport ? "Estacionamento e transportes públicos nas proximidades" : parking;
 

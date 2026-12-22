@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Bus, Car, MapPin } from "lucide-react";
+import { Bus, Car, MapPin, TrainFront } from "lucide-react";
 import { ComingSoonHeader } from "@/components/site/ComingSoonHeader";
 import { Header } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
 import { History } from "@/components/site/History";
+import { LocationActions } from "@/components/site/LocationActions";
 import { PrimeiraVez } from "@/components/site/PrimeiraVez";
 import { accessLabel, visibleLocations } from "@/components/site/locations";
 import { ComingSoon } from "@/components/site/ComingSoon";
@@ -89,6 +90,15 @@ export default async function Home() {
                       </span>
                       <span>{accessLabel(loc.access)}</span>
                     </li>
+                    {loc.access.transport && (
+                      <li className="flex items-start gap-2">
+                        <span className="mt-1 flex shrink-0 gap-1.5 text-primary">
+                          {loc.access.transport.modes.includes("metro") && <TrainFront className="h-4 w-4" />}
+                          {loc.access.transport.modes.includes("bus") && <Bus className="h-4 w-4" />}
+                        </span>
+                        <span>{loc.access.transport.summary}</span>
+                      </li>
+                    )}
                   </ul>
 
                   <dl className="mt-8 divide-y divide-border border-t">
@@ -109,14 +119,7 @@ export default async function Home() {
                     <p className="mt-6 text-sm text-muted-foreground">{loc.mvpNote}</p>
                   )}
 
-                  <a
-                    href={loc.maps}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-8 inline-flex font-display text-xs font-extrabold uppercase tracking-[0.2em] text-primary hover:underline"
-                  >
-                    Ver no mapa →
-                  </a>
+                  <LocationActions maps={loc.maps} transport={loc.access.transport} />
                 </div>
               ))}
             </div>
