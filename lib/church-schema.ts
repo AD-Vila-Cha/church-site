@@ -22,7 +22,7 @@ export function churchJsonLd(showMvp: boolean) {
     sameAs: SOCIALS.map((s) => s.href),
     location: visibleLocations(showMvp).map((loc) => ({
       "@type": "Church",
-      name: `Assembleia de Deus Vila Chã — ${loc.city}`,
+      name: `Assembleia de Deus Vila Chã — ${loc.name}`,
       address: {
         "@type": "PostalAddress",
         streetAddress: loc.street,

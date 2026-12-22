@@ -73,9 +73,9 @@ export default async function Home() {
 
             <div className="mt-12 grid gap-6 lg:grid-cols-2">
               {visibleLocations(showMvp).map((loc) => (
-                <div key={loc.city} className="surface-card p-8 md:p-10">
+                <div key={loc.name} className="surface-card p-8 md:p-10">
                   <h3 className="font-display text-3xl uppercase text-foreground">
-                    {loc.city}
+                    {loc.name}
                   </h3>
                   <ul className="mt-3 space-y-2 text-muted-foreground">
                     <li className="flex items-start gap-2">
