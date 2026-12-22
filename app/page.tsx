@@ -98,7 +98,7 @@ export default async function Home() {
                     )}
                   </ul>
 
-                  <dl className="mt-8 divide-y divide-border border-t">
+                  <dl className="mt-8 divide-y divide-border border-y">
                     {loc.services.map((s) => (
                       <div key={s.day + s.time} className="flex items-baseline gap-4 py-4">
                         <dt className="w-12 shrink-0 font-display text-sm font-extrabold uppercase tracking-widest text-primary">
