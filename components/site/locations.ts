@@ -1,6 +1,9 @@
 type Service = { day: string; time: string; type: string; comingSoonOnly?: boolean; monthly?: boolean };
 
-type Access = { parking: string; publicTransport?: boolean };
+type Transport = { route: string; connections?: string; timetable?: string };
+
+// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gives the line and stop on a row of its own.
+type Access = { parking: string; publicTransport?: boolean; transport?: Transport };
 
 export type Location = {
   name: string;
@@ -24,7 +27,14 @@ export const LOCATIONS: Location[] = [
     street: "R. do Facho 141",
     postalCode: "4485-717",
     maps: "https://www.google.com/maps/search/?api=1&query=Igreja%20Evang%C3%A9lica%20Assembleia%20de%20Deus%20de%20Vila%20Ch%C3%A3&query_place_id=ChIJuV7aWQBDJA0R7eeYOo1JGqc",
-    access: { parking: "Estacionamento gratuito no local" },
+    access: {
+      parking: "Estacionamento gratuito no local",
+      transport: {
+        route: "Autocarro Unir 3531, paragem Praia de Vila Chã (4 min a pé).",
+        connections: "Liga às estações de metro Modivas Sul e VC Fashion Outlet.",
+        timetable: "https://paragens.amp.pt/web/horarios_pdf/schedules/UT3/3531.pdf",
+      },
+    },
     services: [
       { day: "Dom", time: "10:00", type: "Culto de Celebração" },
       { day: "Dom", time: "15:00", type: "Culto de Ceia (1.º domingo do mês)", monthly: true },
@@ -63,7 +73,7 @@ export const LOCATIONS: Location[] = [
   },
 ];
 
-// One line for the access row; parking and public transport share the "nas proximidades" wording.
+// One line for the parking row; generic public transport shares its "nas proximidades" wording.
 export const accessLabel = ({ parking, publicTransport }: Access) =>
   publicTransport ? "Estacionamento e transportes públicos nas proximidades" : parking;
 

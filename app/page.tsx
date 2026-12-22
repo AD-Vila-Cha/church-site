@@ -89,6 +89,30 @@ export default async function Home() {
                       </span>
                       <span>{accessLabel(loc.access)}</span>
                     </li>
+                    {loc.access.transport && (
+                      <li className="flex items-start gap-2">
+                        <Bus className="mt-1 h-4 w-4 shrink-0 text-primary" />
+                        <span>
+                          {loc.access.transport.route}
+                          {loc.access.transport.connections && (
+                            <> {loc.access.transport.connections}</>
+                          )}
+                          {loc.access.transport.timetable && (
+                            <>
+                              {" "}
+                              <a
+                                href={loc.access.transport.timetable}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="whitespace-nowrap text-primary hover:underline"
+                              >
+                                Ver horários →
+                              </a>
+                            </>
+                          )}
+                        </span>
+                      </li>
+                    )}
                   </ul>
 
                   <dl className="mt-8 divide-y divide-border border-t">
