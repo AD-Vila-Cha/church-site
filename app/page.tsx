@@ -105,6 +105,10 @@ export default async function Home() {
                     ))}
                   </dl>
 
+                  {showMvp && loc.mvpNote && (
+                    <p className="mt-6 text-sm text-muted-foreground">{loc.mvpNote}</p>
+                  )}
+
                   <a
                     href={loc.maps}
                     target="_blank"
