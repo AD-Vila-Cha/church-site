@@ -1,4 +1,4 @@
-type Service = { day: string; time: string; type: string; comingSoonOnly?: boolean };
+type Service = { day: string; time: string; type: string; comingSoonOnly?: boolean; monthly?: boolean };
 
 type Access = { parking: string; publicTransport?: boolean };
 
@@ -12,6 +12,7 @@ export type Location = {
   access: Access;
   services: Service[];
   mvpOnly?: boolean;
+  mvpNote?: string;
 };
 
 export const LOCATIONS: Location[] = [
@@ -26,7 +27,7 @@ export const LOCATIONS: Location[] = [
     access: { parking: "Estacionamento gratuito no local" },
     services: [
       { day: "Dom", time: "10:00", type: "Culto de Celebração" },
-      { day: "Dom", time: "15:00", type: "Culto de Ceia (1.º domingo do mês)" },
+      { day: "Dom", time: "15:00", type: "Culto de Ceia (1.º domingo do mês)", monthly: true },
     ],
   },
   {
@@ -40,6 +41,7 @@ export const LOCATIONS: Location[] = [
       parking: "Estacionamento nas proximidades",
       publicTransport: true,
     },
+    mvpNote: "Aos domingos, celebramos na Sede, em Vila Chã.",
     services: [
       { day: "Qua", time: "20:30", type: "Culto de Estudo Bíblico" },
       { day: "Dom", time: "10:00", type: "Culto de Celebração", comingSoonOnly: true },

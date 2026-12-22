@@ -31,7 +31,8 @@ export function churchJsonLd(showMvp: boolean) {
         addressCountry: "PT",
       },
       hasMap: loc.maps,
-      openingHoursSpecification: loc.services.map((s) => ({
+      // A weekly opening-hours spec cannot express "first Sunday of the month", so monthly services stay off it.
+      openingHoursSpecification: loc.services.filter((s) => !s.monthly).map((s) => ({
         "@type": "OpeningHoursSpecification",
         dayOfWeek: DAYS[s.day],
         opens: s.time,
