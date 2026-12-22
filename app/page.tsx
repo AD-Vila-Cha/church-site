@@ -113,7 +113,7 @@ export default async function Home() {
                   </dl>
 
                   {showMvp && loc.mvpNote && (
-                    <p className="border-b py-4 text-sm text-muted-foreground">{loc.mvpNote}</p>
+                    <p className="border-b py-4 text-sm leading-7 text-muted-foreground">{loc.mvpNote}</p>
                   )}
 
                   <LocationActions maps={loc.maps} transport={loc.access.transport} />
