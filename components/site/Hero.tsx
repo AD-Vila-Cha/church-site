@@ -12,8 +12,8 @@ const sundayTimes = (services: (typeof LOCATIONS)[number]["services"]) =>
 const SHARED_SUNDAY_TIMES = sundayTimes(MAIN_LOCATIONS[0].services).filter((time) =>
   MAIN_LOCATIONS.every((loc) => sundayTimes(loc.services).includes(time)),
 );
-const MAIN_CITIES = MAIN_LOCATIONS.map((l) => l.city).join(" e ");
-const OTHER_LOCATIONS = LOCATIONS.slice(2).map((l) => l.city).join(" e ");
+const MAIN_CITIES = MAIN_LOCATIONS.map((l) => l.name).join(" e ");
+const OTHER_LOCATIONS = LOCATIONS.slice(2).map((l) => l.name).join(" e ");
 
 export function Hero() {
   return (

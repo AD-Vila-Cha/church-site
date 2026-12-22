@@ -3,6 +3,7 @@ type Service = { day: string; time: string; type: string; comingSoonOnly?: boole
 type Access = { parking: string; publicTransport?: boolean };
 
 export type Location = {
+  name: string;
   city: string;
   address: string;
   street: string;
@@ -15,19 +16,21 @@ export type Location = {
 
 export const LOCATIONS: Location[] = [
   {
+    name: "Vila Chã (Sede)",
     city: "Vila Chã",
     mvpOnly: true,
-    address: "Tv. das Pedreiras 22, 4485-702 Vila Chã",
-    street: "Tv. das Pedreiras 22",
-    postalCode: "4485-702",
+    address: "R. do Facho 141, 4485-717 Vila Chã",
+    street: "R. do Facho 141",
+    postalCode: "4485-717",
     maps: "https://www.google.com/maps/search/?api=1&query=Igreja%20Evang%C3%A9lica%20Assembleia%20de%20Deus%20de%20Vila%20Ch%C3%A3&query_place_id=ChIJuV7aWQBDJA0R7eeYOo1JGqc",
-    access: { parking: "Estacionamento gratuito" },
+    access: { parking: "Estacionamento gratuito no local" },
     services: [
       { day: "Dom", time: "10:00", type: "Culto de Celebração" },
       { day: "Dom", time: "15:00", type: "Culto de Ceia (1.º domingo do mês)" },
     ],
   },
   {
+    name: "Vila do Conde",
     city: "Vila do Conde",
     address: "R. Dom João III 70-84, 4480-646 Vila do Conde",
     street: "R. Dom João III 70-84",
@@ -44,6 +47,7 @@ export const LOCATIONS: Location[] = [
     ],
   },
   {
+    name: "Barcelos",
     city: "Barcelos",
     address: "R. Bartolomeu Dias, Ed. Panorâmico, Lj 1, 4750-159 Arcozelo",
     street: "R. Bartolomeu Dias, Ed. Panorâmico, Lj 1",
