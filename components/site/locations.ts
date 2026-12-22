@@ -7,8 +7,8 @@ export type Transport = {
   timetable?: string;
 };
 
-// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gets its own row, with the route details behind the card's "Como chegar" toggle.
-type Access = { parking: string; publicTransport?: boolean; transport?: Transport };
+// `transport` gets its own row, with the route details behind the card's "Como chegar" toggle.
+type Access = { parking: string; transport?: Transport };
 
 export type Location = {
   name: string;
@@ -56,7 +56,12 @@ export const LOCATIONS: Location[] = [
     maps: "https://www.google.com/maps/search/?api=1&query=Igreja%20Evang%C3%A9lica%20Assembleia%20de%20Deus%20de%20Vila%20do%20Conde&query_place_id=ChIJwyoQKoZHJA0RIPDqtzMEmRM",
     access: {
       parking: "Estacionamento nas proximidades",
-      publicTransport: true,
+      transport: {
+        modes: ["metro"],
+        summary: "Metro a 5 min a pé",
+        details: "Metro até Portas Fronhas (linha B), a 5 min a pé.",
+        timetable: "https://www.metrodoporto.pt/pages/337",
+      },
     },
     mvpNote: "Aos domingos, celebramos na Sede, em Vila Chã.",
     services: [
@@ -79,10 +84,6 @@ export const LOCATIONS: Location[] = [
     ],
   },
 ];
-
-// One line for the parking row; generic public transport shares its "nas proximidades" wording.
-export const accessLabel = ({ parking, publicTransport }: Access) =>
-  publicTransport ? "Estacionamento e transportes públicos nas proximidades" : parking;
 
 // Locations and services shown for the current flag state; `comingSoonOnly` services drop out once the MVP is on.
 export const visibleLocations = (showMvp: boolean): Location[] =>

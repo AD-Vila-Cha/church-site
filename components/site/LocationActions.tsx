@@ -49,7 +49,7 @@ export function LocationActions({ maps, transport }: { maps: string; transport?:
               >
                 Ver horários
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                <span className="sr-only">(abre o PDF oficial num novo separador)</span>
+                <span className="sr-only">(abre num novo separador)</span>
               </a>
             </>
           )}
