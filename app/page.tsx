@@ -6,7 +6,7 @@ import { Hero } from "@/components/site/Hero";
 import { History } from "@/components/site/History";
 import { LocationActions } from "@/components/site/LocationActions";
 import { PrimeiraVez } from "@/components/site/PrimeiraVez";
-import { accessLabel, visibleLocations } from "@/components/site/locations";
+import { visibleLocations } from "@/components/site/locations";
 import { ComingSoon } from "@/components/site/ComingSoon";
 import { ComingSoonFooter, Footer } from "@/components/site/Footer";
 import { WhatWeDo } from "@/components/site/WhatWeDo";
@@ -84,11 +84,8 @@ export default async function Home() {
                       <span>{loc.address}</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <span className="mt-1 flex shrink-0 gap-1.5 text-primary">
-                        <Car className="h-4 w-4" />
-                        {loc.access.publicTransport && <Bus className="h-4 w-4" />}
-                      </span>
-                      <span>{accessLabel(loc.access)}</span>
+                      <Car className="mt-1 h-4 w-4 shrink-0 text-primary" />
+                      <span>{loc.access.parking}</span>
                     </li>
                     {loc.access.transport && (
                       <li className="flex items-start gap-2">
@@ -101,7 +98,7 @@ export default async function Home() {
                     )}
                   </ul>
 
-                  <dl className="mt-8 divide-y divide-border border-t">
+                  <dl className="mt-8 divide-y divide-border border-y">
                     {loc.services.map((s) => (
                       <div key={s.day + s.time} className="flex items-baseline gap-4 py-4">
                         <dt className="w-12 shrink-0 font-display text-sm font-extrabold uppercase tracking-widest text-primary">
@@ -116,7 +113,7 @@ export default async function Home() {
                   </dl>
 
                   {showMvp && loc.mvpNote && (
-                    <p className="mt-6 text-sm text-muted-foreground">{loc.mvpNote}</p>
+                    <p className="border-b py-4 text-sm leading-7 text-muted-foreground">{loc.mvpNote}</p>
                   )}
 
                   <LocationActions maps={loc.maps} transport={loc.access.transport} />
