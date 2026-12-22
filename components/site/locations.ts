@@ -1,13 +1,13 @@
 type Service = { day: string; time: string; type: string; comingSoonOnly?: boolean; monthly?: boolean };
 
-type Transport = {
+export type Transport = {
   modes: ("metro" | "bus")[];
   summary: string;
   details: string;
   timetable?: string;
 };
 
-// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gets its own row, with the route details behind a toggle.
+// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gets its own row, with the route details behind the card's "Como chegar" toggle.
 type Access = { parking: string; publicTransport?: boolean; transport?: Transport };
 
 export type Location = {

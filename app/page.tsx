@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Bus, Car, ChevronDown, ExternalLink, MapPin, TrainFront } from "lucide-react";
+import { Bus, Car, MapPin, TrainFront } from "lucide-react";
 import { ComingSoonHeader } from "@/components/site/ComingSoonHeader";
 import { Header } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
 import { History } from "@/components/site/History";
+import { LocationActions } from "@/components/site/LocationActions";
 import { PrimeiraVez } from "@/components/site/PrimeiraVez";
 import { accessLabel, visibleLocations } from "@/components/site/locations";
 import { ComingSoon } from "@/components/site/ComingSoon";
@@ -95,33 +96,7 @@ export default async function Home() {
                           {loc.access.transport.modes.includes("metro") && <TrainFront className="h-4 w-4" />}
                           {loc.access.transport.modes.includes("bus") && <Bus className="h-4 w-4" />}
                         </span>
-                        <details className="group min-w-0">
-                          <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                            {loc.access.transport.summary} ·{" "}
-                            <span className="inline-flex items-center gap-0.5 whitespace-nowrap text-primary group-hover:underline">
-                              Como chegar
-                              <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
-                            </span>
-                          </summary>
-                          <p className="mt-2 text-sm">
-                            {loc.access.transport.details}
-                            {loc.access.transport.timetable && (
-                              <>
-                                {" "}
-                                <a
-                                  href={loc.access.transport.timetable}
-                                  target="_blank"
-                                  rel="noreferrer"
-                                  className="inline-flex items-center gap-1 whitespace-nowrap text-primary underline underline-offset-2 hover:no-underline"
-                                >
-                                  Ver horários
-                                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                                  <span className="sr-only">(abre o PDF oficial num novo separador)</span>
-                                </a>
-                              </>
-                            )}
-                          </p>
-                        </details>
+                        <span>{loc.access.transport.summary}</span>
                       </li>
                     )}
                   </ul>
@@ -144,14 +119,7 @@ export default async function Home() {
                     <p className="mt-6 text-sm text-muted-foreground">{loc.mvpNote}</p>
                   )}
 
-                  <a
-                    href={loc.maps}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-8 inline-flex font-display text-xs font-extrabold uppercase tracking-[0.2em] text-primary hover:underline"
-                  >
-                    Ver no mapa →
-                  </a>
+                  <LocationActions maps={loc.maps} transport={loc.access.transport} />
                 </div>
               ))}
             </div>
