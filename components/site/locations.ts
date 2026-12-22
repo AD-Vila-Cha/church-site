@@ -1,8 +1,13 @@
 type Service = { day: string; time: string; type: string; comingSoonOnly?: boolean; monthly?: boolean };
 
-type Transport = { route: string; connections?: string; timetable?: string };
+type Transport = {
+  modes: ("metro" | "bus")[];
+  summary: string;
+  details: string;
+  timetable?: string;
+};
 
-// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gives the line and stop on a row of its own.
+// `publicTransport` folds a generic "nas proximidades" into the parking line; `transport` gets its own row, with the route details behind a toggle.
 type Access = { parking: string; publicTransport?: boolean; transport?: Transport };
 
 export type Location = {
@@ -30,8 +35,10 @@ export const LOCATIONS: Location[] = [
     access: {
       parking: "Estacionamento gratuito no local",
       transport: {
-        route: "Autocarro Unir 3531, paragem Praia de Vila Chã (4 min a pé).",
-        connections: "Liga às estações de metro Modivas Sul e VC Fashion Outlet.",
+        modes: ["metro", "bus"],
+        summary: "Metro + autocarro, paragem a 4 min a pé",
+        details:
+          "Metro até Modivas Sul ou VC Fashion Outlet, depois autocarro Unir 3531 até à paragem Praia de Vila Chã.",
         timetable: "https://paragens.amp.pt/web/horarios_pdf/schedules/UT3/3531.pdf",
       },
     },
