@@ -9,13 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@flags-sdk/vercel": "^1.6.2",
+    "@flags-sdk/vercel": "^1.6.5",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/toolbar": "^0.2.8",
+    "@vercel/toolbar": "^0.2.9",
     "embla-carousel-react": "8.6.0",
-    "flags": "^4.6.1",
-    "lucide-react": "^1.88.0",
-    "next": "16.5.0",
+    "flags": "^4.7.0",
+    "lucide-react": "^1.94.0",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -25,7 +25,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
-    "eslint-config-next": "16.5.0",
+    "eslint-config-next": "16.5.3",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3"
   }
