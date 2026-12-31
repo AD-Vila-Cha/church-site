@@ -36,17 +36,17 @@ export function WhoWeAre() {
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p>
               A Assembleia de Deus Vila Chã é uma comunidade evangélica
-              pentecostal ao serviço das pessoas do concelho de Vila do Conde
-              e região há mais de cinquenta anos. Existimos para que homens,
-              mulheres e crianças conheçam Jesus Cristo, cresçam à Sua
-              semelhança e vivam uma fé que se vê no dia a dia.
+              pentecostal ao serviço das pessoas do concelho de Vila do Conde e
+              região desde 1953. Existimos para que homens, mulheres e crianças
+              conheçam Jesus Cristo, cresçam à Sua semelhança e vivam uma fé que
+              se vê no dia a dia.
             </p>
             <p>
               Não somos um edifício, somos pessoas comuns transformadas pela
               graça de Deus.{" "}
               <span className="highlight-marker text-foreground">
-                Venha como está: encontrará uma casa aberta, uma mensagem
-                clara e alguém disposto a caminhar consigo.
+                Venha como está: encontrará uma casa aberta, uma mensagem clara
+                e alguém disposto a caminhar consigo.
               </span>
             </p>
           </div>
@@ -59,7 +59,11 @@ export function WhoWeAre() {
               className="flex flex-col overflow-hidden rounded-2xl border bg-background transition-shadow duration-300 hover:shadow-[var(--shadow-lift)]"
             >
               <div className="flex h-36 items-center justify-center bg-surface md:h-40">
-                <Icon className="h-14 w-14 text-primary" strokeWidth={1.25} aria-hidden="true" />
+                <Icon
+                  className="h-14 w-14 text-primary"
+                  strokeWidth={1.25}
+                  aria-hidden="true"
+                />
               </div>
               <div className="flex flex-1 flex-col p-8">
                 <h3 className="font-display text-xl uppercase tracking-tight text-primary">

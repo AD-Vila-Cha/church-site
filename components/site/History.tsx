@@ -30,10 +30,9 @@ export function History() {
             <span className="text-gradient-ember">comunidade</span>
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
-            Há mais de cinquenta anos que a Assembleia de Deus Vila Chã
-            caminha ao lado da comunidade e das famílias: em celebração, em
-            oração e no serviço ao próximo. Mudaram as gerações e os lugares, a
-            missão é a mesma.
+            Desde 1953 que a Assembleia de Deus Vila Chã caminha ao lado da
+            comunidade e das famílias: em celebração, em oração e no serviço ao
+            próximo. Mudaram as gerações e os lugares, a missão é a mesma.
           </p>
           <p className="mt-6 font-display text-xs font-extrabold uppercase tracking-[0.22em] text-white/50">
             Vila Chã · Vila do Conde · Barcelos
